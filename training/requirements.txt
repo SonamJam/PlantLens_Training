@@ -1,0 +1,9 @@
+# NOTE: tensorflow-metal 1.2.0 currently fails to load against TF 2.20; skip installing it until Apple ships a compatible build.
+tensorflow==2.20.0
+tensorflow-metal
+numpy
+matplotlib
+seaborn
+pandas
+scikit-learn
+opencv-python
